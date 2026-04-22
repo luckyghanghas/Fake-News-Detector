@@ -1,0 +1,52 @@
+{
+  "articles": [
+    {
+      "label": "real",
+      "text": "The city health department released its annual vaccination report showing a steady rise in school coverage."
+    },
+    {
+      "label": "real",
+      "text": "Researchers at the university published a peer reviewed study on rainfall patterns and crop production."
+    },
+    {
+      "label": "real",
+      "text": "The finance ministry announced new tax guidelines during an official press conference on Tuesday."
+    },
+    {
+      "label": "real",
+      "text": "Local authorities confirmed the bridge will reopen next month after inspections are completed."
+    },
+    {
+      "label": "real",
+      "text": "The election commission released verified voter turnout numbers after statewide counting ended."
+    },
+    {
+      "label": "real",
+      "text": "The weather department warned of heavy rainfall in coastal districts during the weekend advisory."
+    },
+    {
+      "label": "fake",
+      "text": "Secret scientists reveal a magical fruit can erase all disease overnight but leaders refuse to share it."
+    },
+    {
+      "label": "fake",
+      "text": "A viral post claims the moon emitted a hidden signal that instantly changed human DNA worldwide."
+    },
+    {
+      "label": "fake",
+      "text": "Anonymous insiders say drinking silver water guarantees immortality and hospitals are hiding the cure."
+    },
+    {
+      "label": "fake",
+      "text": "An unverified article says a celebrity built a time machine and traveled back to rewrite history."
+    },
+    {
+      "label": "fake",
+      "text": "Posts online claim a miracle powder makes engines run forever without fuel and companies are suppressing it."
+    },
+    {
+      "label": "fake",
+      "text": "Conspiracy pages insist a hidden tower controls dreams through invisible waves every night."
+    }
+  ]
+}
